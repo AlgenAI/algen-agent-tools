@@ -61,9 +61,9 @@ gmail = []
 imap = []
 # Outlook uses httpx, already installed with the Runtime; cryptography (Apache-2.0 or BSD)
 # signs the client assertion when the app authenticates with a certificate.
-outlook = ["cryptography>=42,<51"]
+outlook = ["cryptography>=42,<52"]
 # OneDrive and SharePoint files: httpx, and cryptography for certificate authentication.
-onedrive = ["cryptography>=42,<51"]
+onedrive = ["cryptography>=42,<52"]
 mcp = ["algen-agent-runtime[mcp]>=0.2.0b5,<0.3"]
 # rsa: MySQL 8 authenticates with caching_sha2_password, which needs cryptography.
 mysql = ["aiomysql[rsa]>=0.2,<1"]
